@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-adzinsyariif-the-robots-moved-in-one-l-20261211-qfx8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun entry for The Robots Moved In: One-Line Joke Contest - writes one single-line joke to MAKEFUN_OUTPUT.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
